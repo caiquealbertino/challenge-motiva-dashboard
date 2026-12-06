@@ -105,7 +105,7 @@ Com as dependências instaladas, execute na raiz do projeto:
 ./.venv/bin/python src/ml/train_cut_model.py --data src/ml/data/cut_training_sample.csv --out src/ml/model_bundle.joblib
 ```
 
-O conjunto de dados precisa conter as colunas exigidas pelo script e ao menos 30 linhas válidas. O treinamento substitui o arquivo do modelo usado pela API.
+O conjunto de dados precisa conter as colunas exigidas pelo script e ao menos 30 linhas válidas. O treinamento substitui o arquivo do modelo usado pela API
 
 ## Estrutura
 
